@@ -8,11 +8,9 @@ Ints support arithmetic and comparison operations. Their toString returns a deci
 ### example
 ```
 int a = 10;
-var b = i + 5;
-ref r = a;
-print(a, b, r);
+print(a + 5 * 3);
 ```
 output:
 ```
-10 15 10
+25
 ```

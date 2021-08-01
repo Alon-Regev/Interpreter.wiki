@@ -1,4 +1,3 @@
-## Int (type)
 Int is a basic type. It contains an integer number. It's size should be 4 bytes (based on c++ int).
 
 ### syntax

@@ -1,0 +1,35 @@
+[Home](https://github.com/Alon-Regev/Interpreter/wiki)
+
+<details>
+<summary>Tools</summary>
+
+
+</details>
+
+<details>
+<summary>Types</summary>
+
+- [Bool](https://github.com/Alon-Regev/Interpreter/wiki/Bool)
+- [Function](https://github.com/Alon-Regev/Interpreter/wiki/Function)
+- [Int](https://github.com/Alon-Regev/Interpreter/wiki/Int)
+- [List](https://github.com/Alon-Regev/Interpreter/wiki/List)
+- [Object](https://github.com/Alon-Regev/Interpreter/wiki/Object)
+- [Reference](https://github.com/Alon-Regev/Interpreter/wiki/Reference)
+- [String](https://github.com/Alon-Regev/Interpreter/wiki/String)
+- [Undefined](https://github.com/Alon-Regev/Interpreter/wiki/Undefined)
+
+##### Extension specific
+- [Void](https://github.com/Alon-Regev/Interpreter/wiki/Void)
+</details>
+
+<details>
+<summary>Operators</summary>
+
+
+</details>
+
+<details>
+<summary>Examples</summary>
+
+
+</details>

@@ -1,7 +1,8 @@
 Lists (or arrays) are simple data structure types. They store a variable number of values from any type.
 
 ### syntax
-Lists are initialized with square brackets. They can have any values between them, separated by commas.
+Lists are initialized with square brackets. They can have any values between them, separated by commas.<br/>
+They can be stored in the following types: `list, var, ref`.
 
 ### operators
 Lists support the following operations:

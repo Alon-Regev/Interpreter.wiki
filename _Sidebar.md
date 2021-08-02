@@ -19,6 +19,7 @@
   - [String](https://github.com/Alon-Regev/Interpreter/wiki/String)
   - [Undefined](https://github.com/Alon-Regev/Interpreter/wiki/Undefined)
 - Extension Specific
+  - [Type](https://github.com/Alon-Regev/Interpreter/wiki/Type)
   - [Void](https://github.com/Alon-Regev/Interpreter/wiki/Void)
 </details>
 

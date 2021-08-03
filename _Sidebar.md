@@ -25,12 +25,6 @@
 </details>
 
 <details>
-<summary>Operators</summary>
-
-
-</details>
-
-<details>
 <summary>Examples</summary>
 
 

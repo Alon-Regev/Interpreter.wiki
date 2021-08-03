@@ -25,7 +25,7 @@ hello world
 
 ### .dll modules
 This are modules coded in c++. They export functions which can be used in nli code. They are used for features which aren't included in the standard nli (files, sockets...) or for performance gains. <br/>
-You can use .dll modules from the package manager or you can write your own (see [Writing .dll modules](https://)). <br/>
+You can use .dll modules from the package manager or you can write your own (see [Writing .dll modules](https://github.com/Alon-Regev/Interpreter/wiki/Writing-.dll-modules)). <br/>
 
 example:
 TODO with one of the .dll modules from version 0.9

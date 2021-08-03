@@ -30,5 +30,5 @@
 <details>
 <summary>Examples</summary>
 
-
+  - [dll example](https://github.com/Alon-Regev/Interpreter/wiki/dll-example)
 </details>

@@ -11,6 +11,7 @@
 
 - Regular Types
   - [Bool](https://github.com/Alon-Regev/Interpreter/wiki/Bool)
+  - [Class](https://github.com/Alon-Regev/Interpreter/wiki/Class)
   - [Function](https://github.com/Alon-Regev/Interpreter/wiki/Function)
   - [Int](https://github.com/Alon-Regev/Interpreter/wiki/Int)
   - [List](https://github.com/Alon-Regev/Interpreter/wiki/List)

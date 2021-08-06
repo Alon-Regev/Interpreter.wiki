@@ -30,6 +30,7 @@
 <details>
 <summary>Statements</summary>
 
+  - [If](https://github.com/Alon-Regev/Interpreter/wiki/If)
 </details>
 
 <details>

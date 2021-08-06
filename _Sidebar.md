@@ -34,6 +34,16 @@
 </details>
 
 <details>
+<summary>Functions</summary>
+
+</details>
+
+<details>
+<summary>Libraries</summary>
+
+</details>
+
+<details>
 <summary>Examples</summary>
 
   - [dll example](https://github.com/Alon-Regev/Interpreter/wiki/dll-example)

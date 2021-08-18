@@ -41,6 +41,7 @@
 <details>
 <summary>Libraries</summary>
 
+- [math](https://github.com/Alon-Regev/Interpreter/wiki/math.dll)
 </details>
 
 <details>

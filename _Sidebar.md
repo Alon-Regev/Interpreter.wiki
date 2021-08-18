@@ -43,6 +43,7 @@
 <summary>Libraries</summary>
 
 - [math](https://github.com/Alon-Regev/Interpreter/wiki/math.dll)
+- [regex](https://github.com/Alon-Regev/Interpreter/wiki/regex.dll)
 </details>
 
 <details>

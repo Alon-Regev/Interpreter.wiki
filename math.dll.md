@@ -46,3 +46,20 @@ clamp(x, min, max) | Returns the argument x, or min / max if it is outside of th
 sum(x1, x2...) | Returns the sum of all arguments. A single list can be passed instead.
 product(x1, x2...) | Returns the product of all arguments. A single list can be passed instead.
 average(x1, x2...) | Returns the average of all arguments. A single list can be passed instead.
+
+### use examples
+Use the library with the line `#include math.dll`
+```
+#include math.dll
+list l = [1,5,3,4];
+int largest = max(l);
+print(largest);
+
+float d = distance((0, 0), (3, 4));
+print(d);
+```
+output:
+```
+5
+5
+```

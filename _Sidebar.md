@@ -4,6 +4,7 @@
 <summary>Tools</summary>
 
 - [CMD Interface](https://github.com/Alon-Regev/Interpreter/wiki/CMD-Interface)
+- [Interpreter](https://github.com/Alon-Regev/Interpreter/wiki/Interpreter)
 - [Modules](https://github.com/Alon-Regev/Interpreter/wiki/Modules)
 - [Writing .dll modules](https://github.com/Alon-Regev/Interpreter/wiki/Writing-.dll-modules)
 

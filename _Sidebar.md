@@ -46,6 +46,7 @@
 - [regex](https://github.com/Alon-Regev/Interpreter/wiki/regex.dll)
 - [file](https://github.com/Alon-Regev/Interpreter/wiki/file.dll)
 - [thread](https://github.com/Alon-Regev/Interpreter/wiki/thread.dll)
+- [socket](https://github.com/Alon-Regev/Interpreter/wiki/socket.dll)
 </details>
 
 <details>

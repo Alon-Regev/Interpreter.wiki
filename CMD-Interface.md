@@ -1,8 +1,8 @@
 The Interpreter has a Command Line interface.
 
 ### features
-- you can see a list of options using the command `nli --help`.
-- run a code file: `nli <filename>` will run the .nli code file.
-- use the package manager: `nli --install <package>` / `nli --upload <package>`. More details at (ADD LINK)
-- version: `nli --version` or `nli -v` to see the current version.
-- run the interpreter: `nli` will open the interpreter. More details at [Interpreter](https://github.com/Alon-Regev/Interpreter/wiki/Interpreter).
+- you can see a list of options using the command `--help`.
+- to run a code file, add it as a command line argument. Add `-d` to run it in debug mode.
+- use the package manager: `--install <package>` / `--upload <package>`.
+- version: `--version` or `-v` to see the current version.
+- to run the interpreter, use no command line arguments. More details at [Interpreter](https://github.com/Alon-Regev/Interpreter/wiki/Interpreter).

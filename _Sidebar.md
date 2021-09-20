@@ -15,6 +15,7 @@
 
 - Regular Types
   - [Bool](https://github.com/Alon-Regev/Interpreter/wiki/Bool)
+  - [Char](https://github.com/Alon-Regev/Interpreter/wiki/Char)
   - [Class](https://github.com/Alon-Regev/Interpreter/wiki/Class)
   - [Float](https://github.com/Alon-Regev/Interpreter/wiki/Float)
   - [Function](https://github.com/Alon-Regev/Interpreter/wiki/Function)

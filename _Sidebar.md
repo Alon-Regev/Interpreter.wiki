@@ -34,6 +34,7 @@
 <summary>Statements</summary>
 
   - [If](https://github.com/Alon-Regev/Interpreter/wiki/If)
+  - [Loops](https://github.com/Alon-Regev/Interpreter/wiki/Loops)
 </details>
 
 <details>

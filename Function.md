@@ -8,10 +8,14 @@ functions can be stored in the following types: `function, var, ref`.
 
 
 ### operators
-Functions support assignment and (TODO: overloading)<br/>
-To create a function, the lambda function operator (`=>`) is used. It gets a list of comma seperated parameters on one side, and the body of the function on the other.
+Functions support assignment and overloading<br/>
+To create a function, the lambda function operator (`=>`) is used. It gets a list of comma seperated parameters on one side, and the body of the function on the other. 
+<br/><br/>
+For function overloading, the extension operator (`->`) is used.
+<br/><br/>
+To return a value from the function, the return function is used.
 
-### example
+### example 1
 ```
 int a = 0;
 function f = (int b) => 
@@ -27,4 +31,22 @@ output:
 ```
 a inside: 3
 a outside: 0
+```
+### example 2
+```
+function f = (int a) => 
+{
+    return("number " + a);
+} -> (string s, int a) =>
+{
+    return(s + " " + a);
+}
+
+print(f(4));
+print(f("hi", 5));
+```
+output:
+```
+number 4
+hi 5
 ```

@@ -5,4 +5,4 @@ Here you'll find information on how to program in the \<unnamed interpreter\> la
 - Tools
 - Examples
 
-State: Uncomplete
+State: Incomplete
